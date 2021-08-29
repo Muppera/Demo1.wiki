@@ -1,3 +1,4 @@
 ![](https://raw.githubusercontent.com/Muppera/Demo1/main/image/mob-sc1.PNG)Welcome to the Demo1 wiki!
 ![](https://github.com/Muppera/Demo1/blob/main/image/mob-sc2.PNG)
 ![](https://raw.githubusercontent.com/Muppera/Demo1/main/image/mob-sc3.PNG)
+![](https://raw.githubusercontent.com/Muppera/Demo1/main/image/mob-sc4.PNG)
