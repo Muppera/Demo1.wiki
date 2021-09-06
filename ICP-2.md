@@ -4,6 +4,7 @@ Created HTML document with paragraphs,unordered lists,ordered lists along with d
 ![](https://github.com/Muppera/Demo1/blob/main/icp-2%20output/Screenshot%20(27).png?raw=true)
 ![](https://github.com/Muppera/Demo1/blob/main/icp-2%20output/Screenshot%20(28).png?raw=true)
 ![](https://github.com/Muppera/Demo1/blob/main/icp-2%20output/Screenshot%20(29).png?raw=true)
+In this task added notifications icon and image at the corner and the recently opened tabs below the search bars of Google.
 ![](https://github.com/Muppera/Demo1/blob/main/icp-2%20output/Screenshot%20(30).png?raw=true)
 ![](https://github.com/Muppera/Demo1/blob/main/icp-2%20output/Screenshot%20(31).png?raw=true)
 ![](https://github.com/Muppera/Demo1/blob/main/icp-2%20output/Screenshot%20(32).png?raw=true)
