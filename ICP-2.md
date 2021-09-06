@@ -1,3 +1,4 @@
+Created HTML document with paragraphs,unordered lists,ordered lists along with div and span elements and inline and block elements.Also added images and video.
 ![](https://github.com/Muppera/Demo1/blob/main/icp-2%20output/Screenshot%20(25).png?raw=true)
 ![](https://github.com/Muppera/Demo1/blob/main/icp-2%20output/Screenshot%20(26).png?raw=true)
 ![](https://github.com/Muppera/Demo1/blob/main/icp-2%20output/Screenshot%20(27).png?raw=true)
