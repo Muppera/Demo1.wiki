@@ -10,6 +10,7 @@ In this task added notifications icon and image at the corner and the recently o
 ![](https://github.com/Muppera/Demo1/blob/main/icp-2%20output/Screenshot%20(32).png?raw=true)
 ![](https://github.com/Muppera/Demo1/blob/main/icp-2%20output/Screenshot%20(33).png?raw=true)
 ![](https://github.com/Muppera/Demo1/blob/main/icp-2%20output/Screenshot%20(34).png?raw=true)
+Created a grid with different colors and dimensions as 70*70
 ![](https://github.com/Muppera/Demo1/blob/main/icp-2%20output/Screenshot%20(35).png?raw=true)
 ![](https://github.com/Muppera/Demo1/blob/main/icp-2%20output/Screenshot%20(36).png?raw=true)
 ![](https://github.com/Muppera/Demo1/blob/main/icp-2%20output/Screenshot%20(37).png?raw=true)
